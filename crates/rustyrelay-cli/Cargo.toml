@@ -1,0 +1,16 @@
+[package]
+name = "rustyrelay-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "rustyrelay"
+path = "src/main.rs"
+
+[dependencies]
+rustyrelay-proto = { path = "../rustyrelay-proto" }
+rustyrelay-core = { path = "../rustyrelay-core" }
+clap.workspace = true
